@@ -1,0 +1,51 @@
+/* Music Player JavaFX Styles */
+
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+}
+
+.list-cell {
+    -fx-padding: 5px;
+}
+
+.list-cell:selected {
+    -fx-background-color: #0078d7;
+    -fx-text-fill: white;
+}
+
+.list-cell:hover {
+    -fx-background-color: #e5e5e5;
+}
+
+.button {
+    -fx-background-color: #0078d7;
+    -fx-text-fill: white;
+    -fx-padding: 8px 15px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #005a9e;
+}
+
+.button:pressed {
+    -fx-background-color: #004578;
+}
+
+.progress-bar {
+    -fx-accent: #0078d7;
+}
+
+.slider .thumb {
+    -fx-background-color: #0078d7;
+}
+
+.label {
+    -fx-text-fill: #333333;
+}
