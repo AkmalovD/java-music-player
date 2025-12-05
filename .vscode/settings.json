@@ -1,5 +1,7 @@
 {
     "java.project.referencedLibraries": [
         "C:/Users/LOQ/Desktop/javafx-sdk-25.0.1/lib/**/*.jar"
-    ]
+    ],
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "automatic"
 }
